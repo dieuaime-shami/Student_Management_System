@@ -1,0 +1,50 @@
+{
+  "name": "student_management_system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "dd",
+  "keywords": [
+    "db"
+  ],
+  "homepage": "https://github.com/dieuaime-shami/Student_Management_System#readme",
+  "bugs": {
+    "url": "https://github.com/dieuaime-shami/Student_Management_System/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dieuaime-shami/Student_Management_System.git"
+  },
+  "license": "ISC",
+  "author": "shami",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19",
+    "axios": "^1.16.1",
+    "dotenv": "^17.4.2",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-toastify": "^11.1.0",
+    "swr": "^2.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20.19.41",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "prisma": "6.19",
+    "tailwindcss": "^4",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  }
+}
