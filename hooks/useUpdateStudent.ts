@@ -1,6 +1,7 @@
 import useSWR from "swr";
 import axios from "axios";
 import { toast } from "react-toastify";
+import { fetcher } from "../lib/fetcher";
 
 interface StudentData {
   email: string;
@@ -10,18 +11,17 @@ interface StudentData {
 }
 
 export const useUpdateStudent = (path: string) => {
-  const { mutate } = useSWR(path);
+  const { mutate } = useSWR(path, fetcher);
 
   const updateStudent = async (id: string, studentData: StudentData) => {
     const response = await axios.put(path, { id, ...studentData });
-    toast.success("Student updated successfully");
-
     if (response.status !== 200) {
       toast.error("Failed to update student");
       throw new Error("Failed to update student");
     }
 
-    mutate();
+    toast.success("Student updated successfully");
+    await mutate();
     return response.data;
   };
 
